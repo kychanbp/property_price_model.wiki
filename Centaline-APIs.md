@@ -2,6 +2,8 @@
 * `order`(str) : `desc`, `asc`
 * `sort`(str) : `score`,`reg_date`,`price`,`n_size`,`size`，｀n_unit`,`unit`
 * `daterange`(int:90<=x<=180) : past x days' records. 
+* `refdate`(YYYYMMDD) : the date of which past x days started to count.
+* `pagesize`(int) : the number of records returned per query.
 
 ## Dictionary
 * `score` : 綜合排名
