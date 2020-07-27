@@ -2,6 +2,8 @@
 * https://hkapi.centanet.com/api
 
 # Transaction/Map.json
+Return a list of transactions
+
 * `order`(str) : `desc`, `asc`
 * `sort`(str) : `score`,`reg_date`,`price`,`n_size`,`size`,`n_unit`,`unit`
 * `daterange`(int:90<=x<=180) : past x days' records. 
@@ -68,6 +70,8 @@ curl --location --request POST 'https://hkapi.centanet.com/api/Transaction/Map.j
 ```
 
 # Transaction/Detail.json
+Return transaction details for a particular transaction
+
 * `data_source`(lowecase str) : see `Transaction/Map.json` response
 * `id` : `TransactionID` from `Transaction/Map.json` response
 
