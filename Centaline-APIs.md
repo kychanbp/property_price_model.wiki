@@ -1,6 +1,7 @@
 # api/Transaction/Map.json
-* `order` : `desc`, `asc`
-* `sort` : `score`,`reg_date`,`price`,`n_size`,`size`，｀n_unit`,`unit`
+* `order`(str) : `desc`, `asc`
+* `sort`(str) : `score`,`reg_date`,`price`,`n_size`,`size`，｀n_unit`,`unit`
+* `daterange`(int:90<=x<=180) : past x days' records. 
 
 ## Dictionary
 * `score` : 綜合排名
