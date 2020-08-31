@@ -42,14 +42,14 @@
 | CY_Axis      | level                                                           |
 | Rft_NArea    | same as transaction item                                        |
 | Rft_UPrice   | same as transaction item                                        |
-| Int_Garea    |                                                                 |
-| Int_Uprice   |                                                                 |
-| Memorial     | Unkown                                                          |
+| Int_Garea    | same as transaction item                                        |
+| Int_Uprice   | same as transaction iutem                                       |
+| Memorial     | Unknown                                                         |
 | Reg_Date     | not equal to Ins_Date                                           |
 | Ins_Date     | Reg Date in Transaction Item                                    |
-| Int_BlgAge   |  Age of the building                                            |
+| Int_BlgAge   | Age of the building                                             |
 | RegAddr      | unknown                                                         |
-| Data_Source  |  Unknown                                                        |
+| Data_Source  | Unknown                                                         |
 | PostType     | S                                                               |
 | NameTC       | the name describing the property: estate, property, level, room |
 | scp_c        | chinese district name                                           |
@@ -78,3 +78,5 @@
 | HMA_Lat      | latitide (22.)                                                  |
 | hma_c        | region (chinese)                                                |
 | hma_e        | region (english)                                                |
+
+# Building Information
